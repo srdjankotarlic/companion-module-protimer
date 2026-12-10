@@ -2,6 +2,8 @@
 
 [Bitfocus Companion](https://bitfocus.io/companion) module for **[ProTimer](https://github.com/srdjankotarlic/protimer)** — a free, open-source stage timer for live production (macOS & Windows).
 
+By **[Srdjan Kotarlic](https://github.com/srdjankotarlic)**, independent developer of live-production tools.
+
 Gives you ready-made Stream Deck presets for Start/Pause, Reset, GO next cue, Blackout, time adjustment, speaker messages and on-screen text. Live feedbacks cover connection, warning colors, overtime, running, blackout and messages; variables include the timer plus current and next rundown cues.
 
 See [companion/HELP.md](companion/HELP.md) for setup and the full action list.
